@@ -1,6 +1,6 @@
 # Third-Party Notices
 
-GameZ is distributed as closed-source freeware. Official signed builds are published exclusively through GitHub Releases on `HM-dev3/Gamz`.
+GameZ is distributed as closed-source freeware. Official signed builds are published exclusively through GitHub Releases on `HM-dev3/GameZ`.
 
 ## Open-Source Runtime Components
 

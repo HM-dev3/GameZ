@@ -17,7 +17,7 @@ All settings, per-game profiles, session history, and local engine caches are st
 
 GameZ uses the internet only for:
 
-- Checking for a newer GitHub Release (reading `version.json` and the public GitHub Releases page of `HM-dev3/Gamz`).
+- Checking for a newer GitHub Release (reading `version.json` and the public GitHub Releases page of `HM-dev3/GameZ`).
 - Opening links that you explicitly tap (GitHub, social profiles, Buy Me a Coffee).
 
 ## Permissions explained

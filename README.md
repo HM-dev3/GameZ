@@ -19,10 +19,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/HM-dev3/Gamz/releases">
+  <a href="https://github.com/HM-dev3/GameZ/releases">
     <img src="https://img.shields.io/badge/Download%20Latest%20Beta%20APK-v1.0.0--beta.41-f5f5f7?style=for-the-badge&labelColor=0b0b0b" alt="Download Latest Beta APK" />
   </a>
-  <a href="https://github.com/HM-dev3/Gamz/issues/new/choose">
+  <a href="https://github.com/HM-dev3/GameZ/issues/new/choose">
     <img src="https://img.shields.io/badge/Report%20a%20Bug-GitHub%20Issues-161616?style=for-the-badge&labelColor=0b0b0b" alt="Report a Bug" />
   </a>
 </p>
@@ -182,7 +182,7 @@ See [COMPATIBILITY.md](COMPATIBILITY.md) for the full compatibility sheet.
 
 ## Zero-Root Setup & Permissions
 
-1. **Install** the latest Beta APK from [GitHub Releases](https://github.com/HM-dev3/Gamz/releases).
+1. **Install** the latest Beta APK from [GitHub Releases](https://github.com/HM-dev3/GameZ/releases).
    - **Google Play Protect prompt?** Because GameZ is distributed directly outside the Play Store, Play Protect may show a first-time scan dialog — tap **More details → Install anyway**.
 2. **Activate the engine:**
    - **Android 11–17:** Enable *Wireless debugging* (`Settings → Developer options → Wireless debugging`). Use the built-in **Start Pairing Notification** flow with the 6-digit code from *Pair device with pairing code* (or Shizuku / PC ADB).
@@ -211,7 +211,7 @@ See [COMPATIBILITY.md](COMPATIBILITY.md) for the full compatibility sheet.
 2. Tap **Report Issue** to open the GitHub bug form.
 3. Paste the device report into the **GameZ Device Report** field, describe the game and steps, and submit.
 
-You can also start from [GitHub Issues](https://github.com/HM-dev3/Gamz/issues/new/choose).
+You can also start from [GitHub Issues](https://github.com/HM-dev3/GameZ/issues/new/choose).
 
 ---
 
@@ -231,7 +231,7 @@ GameZ is powered by **Z Frame Generator**, a lightweight native engine running d
 <details>
 <summary><b>2. Is GameZ completely free, or do we have to pay?</b></summary>
 
-It is **100% free for everyone**. The open beta APK is available right now on [GitHub Releases](https://github.com/HM-dev3/Gamz/releases), and the full stable version will stay completely free as well.
+It is **100% free for everyone**. The open beta APK is available right now on [GitHub Releases](https://github.com/HM-dev3/GameZ/releases), and the full stable version will stay completely free as well.
 
 </details>
 
@@ -322,7 +322,7 @@ Even top flagships get held back by game-side 60 FPS locks on 120Hz / 144Hz / 16
 <details>
 <summary><b>15. Where is the download link?</b></summary>
 
-The open beta is live now — download the latest signed APK directly from [GitHub Releases](https://github.com/HM-dev3/Gamz/releases). Install it, finish the in-app setup wizard, and you're ready to play.
+The open beta is live now — download the latest signed APK directly from [GitHub Releases](https://github.com/HM-dev3/GameZ/releases). Install it, finish the in-app setup wizard, and you're ready to play.
 
 </details>
 
@@ -429,6 +429,6 @@ Created by **Hasib (`@HM-dev3`)**.
 
 ## Releases &amp; Distribution
 
-GameZ is distributed as a **closed-source, free open beta**. Official signed APKs and SHA-256 checksums are published exclusively on [GitHub Releases](https://github.com/HM-dev3/Gamz/releases). No accounts, activation keys, or subscriptions are required.
+GameZ is distributed as a **closed-source, free open beta**. Official signed APKs and SHA-256 checksums are published exclusively on [GitHub Releases](https://github.com/HM-dev3/GameZ/releases). No accounts, activation keys, or subscriptions are required.
 
 <sub>© 2026 Hasib (HM-dev3). All rights reserved. See [PRIVACY.md](PRIVACY.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).</sub>

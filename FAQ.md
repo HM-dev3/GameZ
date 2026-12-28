@@ -12,7 +12,7 @@ GameZ is powered by **Z Frame Generator**, a lightweight native engine running d
 
 ### 2. Is GameZ completely free, or do we have to pay?
 
-It is **100% free for everyone**. The open beta APK is available right now on [GitHub Releases](https://github.com/HM-dev3/Gamz/releases), and the full stable version will stay completely free as well.
+It is **100% free for everyone**. The open beta APK is available right now on [GitHub Releases](https://github.com/HM-dev3/GameZ/releases), and the full stable version will stay completely free as well.
 
 ### 3. What are the device requirements — does it work on any phone?
 
@@ -68,7 +68,7 @@ Even top flagships get held back by game-side 60 FPS locks on 120Hz / 144Hz / 16
 
 ### 15. Where is the download link?
 
-The open beta is live now — download the latest signed APK directly from [GitHub Releases](https://github.com/HM-dev3/Gamz/releases). Install it, finish the in-app setup wizard, and you're ready to play.
+The open beta is live now — download the latest signed APK directly from [GitHub Releases](https://github.com/HM-dev3/GameZ/releases). Install it, finish the in-app setup wizard, and you're ready to play.
 
 ---
 
