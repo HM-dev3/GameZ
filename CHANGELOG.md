@@ -2,6 +2,31 @@
 
 All notable changes to GameZ are documented in this file.
 
+## v1.0.3 — 2026-12-30
+
+Major stability, reliability, and cross-ROM compatibility release removing aggressive anti-tamper friction, fixing OEM overlay/shade/recorder detection issues, and hardening Vulkan recovery across Android 9+ devices.
+
+> **Update Notice:** Existing users on `v1.0.2`, `v1.0.1`, `v1.0.0`, and `v1.0.0-beta.41` are automatically notified and GameZ automatically downloads and stages **v1.0.3** in the background (24-hour update window); `v1.0.0-beta.40` and earlier require an immediate update.
+
+- **Zero False Integrity Blocks & Offline-Ready Launch:**
+  - Removed aggressive anti-hooking heuristics, live memory scanning, hidden mid-game traps, and offline/post-reboot lockouts so legitimate devices running OEM Game Boosters, Shizuku, Developer Options, or custom ROMs never hit false blocks or silent exits.
+  - Removed brittle custom TLS CA allowlisting in the updater (relying on Android's standard OS TLS validation plus strict SHA-256 and release-certificate checks on downloaded APKs), fixing update download failures behind AdGuard, private DNS, or custom ROM certificate stores.
+- **OEM Overlay, Notification Shade & External Recorder Fixes:**
+  - Removed blanket auto-mirror virtual-display flagging so OEM background virtual displays (Transsion SmartPanel, ColorOS/Oplus CarLink, HyperOS Mirror) no longer falsely pause GameZ as an external screen recorder.
+  - Added Android 12–14 hex window-flag (`FLAG_NOT_FOCUSABLE`) parsing and foreground-focus guards in notification-shade detection so collapsed OEM shades never keep the overlay stuck paused over games.
+  - Fixed floating-window detection alongside GameZ's active VirtualDisplay and enabled foreground polling unconditionally in tools-only mode.
+- **OS-Agnostic Core, Sandboxed OEM Add-Ons & Vulkan Recovery:**
+  - Isolated optional OEM/hidden Android APIs behind a runtime capability sandbox so any ROM-blocked toggle disables itself cleanly without crashing or flickering frame generation; added external-format `VkSamplerYcbcrConversion` fallback and `AttachedSurfaceControl` HyperOS 3 exemption.
+  - Added automatic Vulkan swapchain recreation after repeated acquire timeouts on stalled Mali, Unisoc, and MediaTek buffer queues, plus automatic Safe Mode recovery (`FP32`, `25%` Flow Scale, filters off) and 1-tap structured failure diagnostics in Device Report.
+  - Completed modern PowerVR `BXM-8-256` unblock, added OriginOS refresh keep-alive, promoted fast Unisoc T820 (`<= 3.0 ms`) GPUs to native capture resolution, raised proven-session dark-scene grace to `8.0s`, fixed Flow Scale pause/resume sync, and paired MediaCodec `KEY_LEVEL` with `KEY_PROFILE` so saved recordings play cleanly in Samsung / MediaTek / Exynos video players.
+
+### Release File
+- `GameZ-v1.0.3.apk` (`8,107,402` bytes, universal `arm64-v8a` + `armeabi-v7a`)
+- SHA-256: `56f9a7a44972b13e42153e886cba4f8815d165c567f42255265d2cf62feb61f7`
+- Signing Cert SHA-256: `5b1b33741cf3338ed8687f59b61a915624ae9a196ec50b5f9477ebfed2c6e1b3`
+
+---
+
 ## v1.0.2 — 2026-12-29
 
 Comprehensive post-launch regression & stability release fixing every verified issue reported between the beta builds and `v1.0.0` / `v1.0.1` across frame pacing, Android 16/17 overlays, Wireless Debugging discovery, GPU probing, and HUD alerts.

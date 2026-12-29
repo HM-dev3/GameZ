@@ -9,18 +9,18 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Android-10%2B-f5f5f7?style=for-the-badge&labelColor=0b0b0b" alt="Android 10+" />
+  <img src="https://img.shields.io/badge/Android-9%2B-f5f5f7?style=for-the-badge&labelColor=0b0b0b" alt="Android 9+" />
   <img src="https://img.shields.io/badge/ABI-Universal%20arm64%20%2B%20v7a-f5f5f7?style=for-the-badge&labelColor=0b0b0b" alt="Universal arm64 + v7a" />
   <img src="https://img.shields.io/badge/Core-Rust%20%2B%20Vulkan-f5f5f7?style=for-the-badge&labelColor=0b0b0b" alt="Rust + Vulkan" />
   <img src="https://img.shields.io/badge/Root-Not%20Required-f5f5f7?style=for-the-badge&labelColor=0b0b0b" alt="Zero Root" />
   <img src="https://img.shields.io/badge/Access-Free%20Official%20Release-f5f5f7?style=for-the-badge&labelColor=0b0b0b" alt="Free Official Release" />
-  <img src="https://img.shields.io/badge/Release-v1.0.1-161616?style=for-the-badge&labelColor=0b0b0b" alt="Release v1.0.1" />
+  <img src="https://img.shields.io/badge/Release-v1.0.3-161616?style=for-the-badge&labelColor=0b0b0b" alt="Release v1.0.3" />
   <img src="https://img.shields.io/badge/Processors-Snapdragon%20%C2%B7%20Dimensity%20%C2%B7%20Exynos-f5f5f7?style=for-the-badge&labelColor=0b0b0b" alt="Processors: Snapdragon · Dimensity · Exynos" />
 </p>
 
 <p align="center">
   <a href="https://github.com/HM-dev3/GameZ/releases/latest">
-    <img src="https://img.shields.io/badge/Download%20GameZ%20v1.0.1%20APK-Latest%20Release-f5f5f7?style=for-the-badge&labelColor=0b0b0b" alt="Download GameZ v1.0.1 APK" />
+    <img src="https://img.shields.io/badge/Download%20GameZ%20v1.0.3%20APK-Latest%20Release-f5f5f7?style=for-the-badge&labelColor=0b0b0b" alt="Download GameZ v1.0.3 APK" />
   </a>
   <a href="https://github.com/HM-dev3/GameZ/issues/new/choose">
     <img src="https://img.shields.io/badge/Report%20a%20Bug-GitHub%20Issues-161616?style=for-the-badge&labelColor=0b0b0b" alt="Report a Bug" />
@@ -28,9 +28,8 @@
 </p>
 
 <p align="center">
-  <sub><b>GameZ v1.0.1 Official Update</b> — Fixes the <code>11.5 ms</code> Economy <code>2×</code> VK11 probe cutoff (now <code>15.0 ms</code>) for <b>Adreno 610</b> (Snapdragon 680/685) &amp; <b>Mali-G57</b> (Unisoc T606/T612/T7250), unlocks real Vulkan benchmark verification for modern <b>PowerVR B-Series (BXM-8-256)</b> on <b>Dimensity 7020 / 7025</b> (keeping legacy PowerVR Rogue strictly rejected), persists follow-verification progress synchronously across OS background kills, and fixes <b>Samsung A55 (Xclipse 530)</b> mode-switch distortion &amp; 30 FPS duplicate-filter drops (SHA-256: <code>8fd2ce4a324ac5f8e75926deb1e54d11889d1db94481229f06949696a8662f2e</code>).</sub><br />
-  <sub><b>UPDATE NOTICE FOR EARLIER BUILDS:</b> <code>v1.0.0</code> and <code>v1.0.0-beta.41</code> will automatically prompt to update to <b>v1.0.1</b> (24-hour update window before locking until updated). <code>v1.0.0-beta.40</code> and earlier require an immediate update to <b>v1.0.1</b>.</sub><br />
-  <sub><b>DAILY ONLINE CHECK-IN REQUIRED:</b> GameZ verifies access and checks for updates against GitHub every 24 hours (and after a phone reboot). An active internet connection and an official unmodified APK from this repo are required.</sub><br />
+  <sub><b>GameZ v1.0.3 Official Update</b> — Removes aggressive anti-tamper friction &amp; offline/reboot lockouts, fixes OEM notification-shade hex flags and false auto-mirror recorder pauses (XOS / ColorOS / HyperOS), adds sandboxed OEM add-ons, automatic Vulkan Safe Mode &amp; swapchain timeout recovery, completes <b>PowerVR BXM-8-256</b> &amp; <b>OriginOS</b> support, and fixes MediaCodec recording playback on Samsung / MediaTek / Exynos (SHA-256: <code>56f9a7a44972b13e42153e886cba4f8815d165c567f42255265d2cf62feb61f7</code>).</sub><br />
+  <sub><b>AUTOMATIC UPDATE NOTICE:</b> Earlier builds (<code>v1.0.2</code>, <code>v1.0.1</code>, <code>v1.0.0</code>, and <code>v1.0.0-beta.41</code>) are automatically notified and download <b>v1.0.3</b> in the background (24-hour update window). <code>v1.0.0-beta.40</code> and earlier require an immediate update to <b>v1.0.3</b>.</sub><br />
   <sub><b>IMPORTANT — Turn OFF Your Phone's Gaming Overlay:</b> Disable <b>Game Turbo</b>, <b>Game Booster</b>, <b>Games Toolkit</b>, <b>Ultra Game Mode</b>, <b>Moto Gametime</b>, <b>Game Genie</b>, <b>XArena / Game Mode</b>, FPS counters, and chat bubbles before using GameZ — competing overlays fight GameZ while it generates frames and cause stutter, flicker, or FPS drops.</sub><br />
   <sub><b>COOLER RECOMMENDED FOR FRAME GENERATION:</b> Generating higher FPS (<code>2×</code> / <code>3×</code>) increases GPU and display work, which naturally raises battery drain and heat. An active phone cooler keeps temps low, prevents thermal throttling, protects battery health, and holds boosted FPS steady.</sub><br />
   <sub><b>FULLY SUPPORTED</b> — Snapdragon Adreno 7xx / 8xx (7+ Gen 2, 7 / 7+ Gen 3, 8 Gen 1–3, 8s Gen 3 / 4, 8 Elite) · MediaTek Dimensity 8000 / 9000 (8100–9400, <b>8500-Ultra / POCO X8 Pro</b>, <b>9500s / Mali-G925-Immortalis</b>) · Samsung Exynos Xclipse (<b>1480 / A55</b>, <b>1580 / A56</b>, 2200, 2400+)<br />

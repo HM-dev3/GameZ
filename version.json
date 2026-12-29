@@ -1,18 +1,18 @@
 {
-  "versionName": "1.0.2",
-  "versionCode": 61,
-  "tag": "v1.0.2",
-  "releaseUrl": "https://github.com/HM-dev3/GameZ/releases/tag/v1.0.2",
-  "apkUrl": "https://github.com/HM-dev3/GameZ/releases/download/v1.0.2/GameZ-v1.0.2.apk",
-  "apkSha256": "dc6f78966b0c5c5376f1d3bd46f4482f181660df660497e028ba77957670e878",
-  "sha256SumsUrl": "https://github.com/HM-dev3/GameZ/releases/download/v1.0.2/SHA256SUMS.txt",
+  "versionName": "1.0.3",
+  "versionCode": 62,
+  "tag": "v1.0.3",
+  "releaseUrl": "https://github.com/HM-dev3/GameZ/releases/tag/v1.0.3",
+  "apkUrl": "https://github.com/HM-dev3/GameZ/releases/download/v1.0.3/GameZ-v1.0.3.apk",
+  "apkSha256": "56f9a7a44972b13e42153e886cba4f8815d165c567f42255265d2cf62feb61f7",
+  "sha256SumsUrl": "https://github.com/HM-dev3/GameZ/releases/download/v1.0.3/SHA256SUMS.txt",
   "changelog": [
-    "Frame-pacing stutter & jitter fix: stops duplicate-frame precheck from false-triggering on 60 Hz panels or isolated pauses, caps fence waits to 2-4 ms, and auto-disables on busy GPUs.",
-    "Android 16/17 overlay & HUD reliability fix: fixes multi-display VirtualDisplay foreground detection, One UI / Android 17 ghost NotificationShade false pauses, and MediaProjection foreground-service launch timing.",
-    "Clean in-game HUD & Edge Beacon: auto-dismisses 60 Hz / advisory banners after 5s, removes FG BLOCKED HUD spam for advisories, and upgrades Edge Beacon to a hardware-accelerated View.",
-    "Pixel 8a FP16 protection, HyperOS 3 trusted opacity exclusion, mid-low Flow Scale AUTO migration, Wireless Debugging mDNS recovery, dismissible pairing errors, and faster uncached manifest failover."
+    "Zero false integrity blocks & offline-ready launch: removed aggressive anti-hooking heuristics, offline/reboot lockouts, and custom TLS CA blocks that broke updates or triggered alongside OEM boosters, Shizuku, or Developer Options.",
+    "OEM overlay & shade reliability fix: stops OEM auto-mirror virtual displays (SmartPanel, CarLink, Mirror) from falsely pausing GameZ as a screen recorder, parses Android 12-14 hex notification-shade flags, and fixes floating-window detection.",
+    "Vulkan stability & automatic Safe Mode: recovers automatically from stalled Mali/Unisoc/MediaTek swapchain acquire timeouts, adds automatic Safe Mode fallback with 1-tap structured failure diagnostics, and isolates optional OEM APIs in a runtime sandbox.",
+    "GPU, recorder & Flow Scale fixes: completes PowerVR BXM-8-256 unblock, adds OriginOS refresh keep-alive, upgrades Unisoc T820 native capture, pairs MediaCodec KEY_LEVEL for Samsung/MediaTek playback, and fixes Flow Scale pause/resume sync."
   ],
   "prerelease": false,
-  "policy": "v1|seq=34|enabled=1|leaseH=24|minCode=42|latestCode=61|deadline=1798646223|issued=1798559828|msg=GameZ v1.0.2 is live with major stability, frame-pacing, Android 16/17 overlay, and Wireless Debugging fixes! Update now.",
-  "policySig": "558121c37269f96f2379605be8c5cf7d6fc8c620a2f0725a323742535fb5d736df936ba94f0fd13e5f2318f2d06a7b83559a6e715bcaceca819fa042c04fd90d"
+  "policy": "v1|seq=35|enabled=1|leaseH=24|minCode=42|latestCode=62|deadline=1798657639|issued=1798571273|msg=GameZ v1.0.3 is live - smoother, faster, zero false integrity blocks, offline-ready, and major OEM overlay & stability fixes! Update now.",
+  "policySig": "576d3ad602fd1d4032c1a8d5613796f2f17020aa3108409f7c93bf211e1ba8f9014ca8e13abd2ee6b163309bd0190c49a7e5b1dfbae5ae2e6169cd4229705a09"
 }
