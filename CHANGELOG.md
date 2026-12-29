@@ -2,6 +2,31 @@
 
 All notable changes to GameZ are documented in this file.
 
+## v1.0.4 — 2026-12-30
+
+Major first-launch reliability, unstoppable Frame Generation, mid-range performance, and professional Tools Suite Mode release across Android 9+ devices.
+
+> **Update Notice:** Existing users on `v1.0.3`, `v1.0.2`, `v1.0.1`, `v1.0.0`, and `v1.0.0-beta.41` are automatically notified and GameZ automatically downloads and stages **v1.0.4** in the background (24-hour update window); `v1.0.0-beta.40` and earlier require an immediate update.
+
+- **Instant First-Launch Frame Generation:**
+  - Eliminated startup race conditions between portrait-to-landscape rotation, capture surface attachment, initial configuration sync, and dark splash-screen guards so Frame Generation starts immediately without leaving and returning to the game.
+  - Expanded HyperOS 3 / 4 overlay exclusion, root surface-layer lookup, trusted-overlay fallback, and system opacity unlock, while moving capability probing off the main thread.
+- **Unstoppable Frame Generation Under Heat & Load:**
+  - Removed 60 Hz, thermal, and overload engine detaches and permanent black-screen lockouts so Frame Generation keeps recovering and running continuously under heavy load or high temperatures.
+- **Faster Mid-Range & 2K Synthesis + Dedicated HDR Fast Path:**
+  - Automatically routes downscaled captures (including Adreno 619, Adreno 610, Adreno 640 2K, and Mali-G57) through fast capture-resolution compute synthesis with a lightweight upscale pass, eliminating upscaled fragment-warp overhead and mid-match stalls.
+  - Added a dedicated lightweight 1-tap HDR vibrance shader path to avoid heavy multi-filter shader spills on mid-range GPUs, and gated acquire-timeout swapchain resets to prevent unnecessary freezes.
+  - Added Transsion HiOS 16 `refresh_rate_mode` support and fixed Shizuku service version and pre-warmed capability reporting in Device Reports.
+- **Professional Tools Suite Mode:**
+  - Devices whose hardware cannot run Frame Generation (32-bit Android, legacy PowerVR Rogue, software Vulkan, `< Vulkan 1.1`, or GPUs exceeding the real-time compute budget) now keep **Deep Booster, Metrics HUD & Ping, Aim Sight Crosshair, Refresh Rate Lock, Focus Shield, Footstep EQ, Clean Screenshot, Standard Screen Recorder, and Private Game Vault** unlocked, with clear per-device explanations of why Frame Generation features are locked.
+
+### Release File
+- `GameZ-v1.0.4.apk` (`8,195,574` bytes, universal `arm64-v8a` + `armeabi-v7a`)
+- SHA-256: `7c064a93d98ccab4979735130c4bb342208b2501f8c6c75436e9551ec12a9056`
+- Signing Cert SHA-256: `5b1b33741cf3338ed8687f59b61a915624ae9a196ec50b5f9477ebfed2c6e1b3`
+
+---
+
 ## v1.0.3 — 2026-12-30
 
 Major stability, reliability, and cross-ROM compatibility release removing aggressive anti-tamper friction, fixing OEM overlay/shade/recorder detection issues, and hardening Vulkan recovery across Android 9+ devices.

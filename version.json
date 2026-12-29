@@ -1,18 +1,18 @@
 {
-  "versionName": "1.0.3",
-  "versionCode": 62,
-  "tag": "v1.0.3",
-  "releaseUrl": "https://github.com/HM-dev3/GameZ/releases/tag/v1.0.3",
-  "apkUrl": "https://github.com/HM-dev3/GameZ/releases/download/v1.0.3/GameZ-v1.0.3.apk",
-  "apkSha256": "56f9a7a44972b13e42153e886cba4f8815d165c567f42255265d2cf62feb61f7",
-  "sha256SumsUrl": "https://github.com/HM-dev3/GameZ/releases/download/v1.0.3/SHA256SUMS.txt",
+  "versionName": "1.0.4",
+  "versionCode": 63,
+  "tag": "v1.0.4",
+  "releaseUrl": "https://github.com/HM-dev3/GameZ/releases/tag/v1.0.4",
+  "apkUrl": "https://github.com/HM-dev3/GameZ/releases/download/v1.0.4/GameZ-v1.0.4.apk",
+  "apkSha256": "7c064a93d98ccab4979735130c4bb342208b2501f8c6c75436e9551ec12a9056",
+  "sha256SumsUrl": "https://github.com/HM-dev3/GameZ/releases/download/v1.0.4/SHA256SUMS.txt",
   "changelog": [
-    "Zero false integrity blocks & offline-ready launch: removed aggressive anti-hooking heuristics, offline/reboot lockouts, and custom TLS CA blocks that broke updates or triggered alongside OEM boosters, Shizuku, or Developer Options.",
-    "OEM overlay & shade reliability fix: stops OEM auto-mirror virtual displays (SmartPanel, CarLink, Mirror) from falsely pausing GameZ as a screen recorder, parses Android 12-14 hex notification-shade flags, and fixes floating-window detection.",
-    "Vulkan stability & automatic Safe Mode: recovers automatically from stalled Mali/Unisoc/MediaTek swapchain acquire timeouts, adds automatic Safe Mode fallback with 1-tap structured failure diagnostics, and isolates optional OEM APIs in a runtime sandbox.",
-    "GPU, recorder & Flow Scale fixes: completes PowerVR BXM-8-256 unblock, adds OriginOS refresh keep-alive, upgrades Unisoc T820 native capture, pairs MediaCodec KEY_LEVEL for Samsung/MediaTek playback, and fixes Flow Scale pause/resume sync."
+    "Instant first-launch Frame Generation: fixes orientation/capture startup races, dark-splash guard latches, and HyperOS 3/4 overlay opacity false blocks so Frame Gen activates immediately without leaving and returning.",
+    "Unstoppable Frame Generation under heat & heavy load: removes 60 Hz, thermal, and overload detaches and permanent black-screen lockouts across all supported chips and Android ROMs.",
+    "Faster mid-range & 2K synthesis + dedicated HDR fast path: eliminates upscaled fragment-warp overhead on Adreno 619 / 610 / 640 and Mali-G57, adds a 1-tap HDR shader path, and fixes HiOS 16 refresh lock & Shizuku capability reporting.",
+    "Professional Tools Suite Mode: devices whose hardware cannot run Frame Generation now unlock Deep Booster, Metrics HUD, Crosshair, Refresh Lock, Focus Shield, Footstep EQ, Clean Screenshot, Standard Screen Recorder, and Private Game Vault with clear per-device explanations."
   ],
   "prerelease": false,
-  "policy": "v1|seq=35|enabled=1|leaseH=24|minCode=42|latestCode=62|deadline=1798657639|issued=1798571273|msg=GameZ v1.0.3 is live - smoother, faster, zero false integrity blocks, offline-ready, and major OEM overlay & stability fixes! Update now.",
-  "policySig": "576d3ad602fd1d4032c1a8d5613796f2f17020aa3108409f7c93bf211e1ba8f9014ca8e13abd2ee6b163309bd0190c49a7e5b1dfbae5ae2e6169cd4229705a09"
+  "policy": "v1|seq=36|enabled=1|leaseH=24|minCode=42|latestCode=63|deadline=1798664043|issued=1798577646|msg=GameZ v1.0.4 is live - instant first-launch Frame Gen, unstoppable gameplay under heat/load, faster mid-range synthesis & HDR, and Tools Suite Mode! Update now.",
+  "policySig": "356404c07121281d1808ede49165560de726ce2a5e193fb8dbcaac8ebdd523ba860f8b15e9743c8ca4152e32f14935d7cbbdf176258fc940c02360a6572b680b"
 }
