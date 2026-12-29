@@ -2,6 +2,41 @@
 
 All notable changes to GameZ are documented in this file.
 
+## v1.0.2 — 2026-12-29
+
+Comprehensive post-launch regression & stability release fixing every verified issue reported between the beta builds and `v1.0.0` / `v1.0.1` across frame pacing, Android 16/17 overlays, Wireless Debugging discovery, GPU probing, and HUD alerts.
+
+> **Update Notice:** Existing users on `v1.0.1`, `v1.0.0`, and `v1.0.0-beta.41` are automatically notified to update to **GameZ v1.0.2** (24-hour update window); `v1.0.0-beta.40` and earlier require an immediate update.
+
+- **Frame-pacing stutter & jitter fix (`CaptureDupFilter`):**
+  - Disabled duplicate precheck on `60 Hz` displays where `16.67 ms` capture cadence is normal (fixing massive frame drops on `60 Hz` phones).
+  - Added clean-motion streak decay so isolated single-frame pauses during long matches never accumulate into a false trigger, tightened burst activation (`4` consecutive interleaved hits), and shortened clean-motion deactivation from `300` to `45` frames.
+  - Lowered precheck fence wait from `12 ms` to `2–4 ms` (`refresh_ns / 3`) and auto-deactivated precheck after `2` consecutive timeouts so it can never stall a `120 Hz` / `144 Hz` / `165 Hz` GPU pipeline.
+- **Android 16 / 17 overlay, HUD & notification-shade detection fix:**
+  - Anchored foreground package detection strictly to `Display: mDisplayId=0` so GameZ's own `VirtualDisplay` can no longer truncate `mCurrentFocus` on Android 16/17 devices, and fixed the `dumpsys activity activities` fallback when `dumpsys window` yields an empty focus.
+  - Fixed notification-shade detection to skip `WindowStateAnimator{NotificationShade}` entries and reject zero-surface / hidden / non-ready shade layers (`mHasSurface=false`, `mDrawState=NO_SURFACE`, `isReadyForDisplay()=false`, `mViewVisibility=0x4/0x8`) that falsely held games paused on One UI 9.0 / Android 17.
+  - Promoted `MEDIA_PROJECTION` foreground service type immediately on service start when capture consent/projection is staged and waited briefly for overlay initialization before switching to the launched game activity.
+- **Clean in-game HUD, auto-dismissing 60 Hz / bypass notices & solid Edge Beacon:**
+  - Auto-dismisses non-fatal `60 Hz`, native-max-Hz, and advisory alert pills after `5 seconds` per session instead of keeping them permanently pinned over gameplay, and tailors copy for native `60 Hz` panels vs high-Hz panels locked to `60 Hz`.
+  - Restricted `"FG BLOCKED"` on the FPS HUD to genuine hard blockers (never shown for advisory or `60 Hz` passthrough notices).
+  - Upgraded the in-game **Edge Beacon** from a `SurfaceView` to a hardware-accelerated `View` so the floating bar never vanishes on static menus or flickers on the screen edge.
+  - Increased `60 Hz` swapchain acquire timeout headroom (`14 ms` real / `10 ms` generated) to eliminate spurious `60 Hz` acquire timeouts.
+- **Mali FP16, HyperOS 3 exclusion, `mid-low` Flow Scale & `Adreno 610` probe fixes:**
+  - Raised runtime FP16 probe corruption threshold (`2 -> 4` consecutive failures with `realSum >= 20.0`), cleared stale `.precision` files when the hardware benchmark validates FP16, and routed Mali FP16 fallback to fast `VK11` instead of slow `FP32` (fixing Pixel 8a / `Mali-G715` FPS drops).
+  - Extended root `SurfaceControl` extraction (`AttachedSurfaceControl` hidden-API exemption + `getViewRootImpl()` + `mBlastSurfaceControl` fallback) to eliminate false `80% opacity` blockers on HyperOS 3, refreshed the settle watchdog timer when upgrading capture stages (preventing false `"Capture blocked"` trips), and migrated stale oversized manual `mid-low` Flow Scale values (`> 22%`) back to `AUTO` (`20%`).
+  - Benchmarked `mid-low` GPUs directly at their true `20%` runtime workload with a dedicated deadline (`HW_VERDICT_SCHEMA = 28`, `PROBE_SCHEMA_VERSION = 27`, keeping the strict `15.0 ms` real-time cutoff intact).
+- **Wireless Debugging mDNS recovery, dismissible notifications & faster manifest failover:**
+  - Fixed `WirelessAdbDiscovery` state wedge on `onStartDiscoveryFailed`, serialized async `stopServiceDiscovery` → `start` with a `500 ms` fallback, added exponential watchdog backoff (`8s -> 15s -> 30s -> 60s`), and surfaced an actionable recovery card when Android's `adb_wifi_enabled` stops broadcasting.
+  - Detached foreground service on failed pairing notifications and added a **Dismiss** button so notifications can always be cleared cleanly.
+  - Prioritized GitHub Contents API and `hasibm.com` ahead of cached `cdn.jsdelivr.net@main` with `5s/6s` per-tier failover timeouts and automatic uncached retry on stale CDN responses.
+
+### Release File
+- `GameZ-v1.0.2.apk` (`8,105,658` bytes, universal `arm64-v8a` + `armeabi-v7a`)
+- SHA-256: `dc6f78966b0c5c5376f1d3bd46f4482f181660df660497e028ba77957670e878`
+- Signing Cert SHA-256: `5b1b33741cf3338ed8687f59b61a915624ae9a196ec50b5f9477ebfed2c6e1b3`
+
+---
+
 ## v1.0.1 — 2026-12-29
 
 Targeted compatibility, account-verification reliability, and Vulkan 1.1 optical-flow stability update fixing proven post-launch issues from `v1.0.0`.
