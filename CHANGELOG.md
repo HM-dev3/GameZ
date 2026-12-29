@@ -2,6 +2,27 @@
 
 All notable changes to GameZ are documented in this file.
 
+## v1.0.1 — 2026-12-29
+
+Targeted compatibility, account-verification reliability, and Vulkan 1.1 optical-flow stability update fixing proven post-launch issues from `v1.0.0`.
+
+> **Update Notice:** Earlier builds (`v1.0.0` and `v1.0.0-beta.41`) are automatically notified to update to **GameZ v1.0.1** (24-hour update grace window); `v1.0.0-beta.40` and earlier require an immediate update.
+
+- **Real-time `2×` VK11 compute budget fix (`Adreno 610` & `Mali-G57`):** Raised the Economy `2×` VK11 benchmark cutoff from `11.5 ms` to `15.0 ms` (matching the `16.67 ms` budget of `30 → 60 FPS` and accounting for the heavier non-fused benchmark pass), keeping `mid-low` GPUs strictly sealed at `2×` for stability. Automatically invalidates stale `v1.0.0` verdicts (`HW_VERDICT_SCHEMA = 27`, `PROBE_SCHEMA_VERSION = 26`) so affected phones re-verify cleanly on first launch.
+- **Benchmark-driven modern Imagination B-Series (`BXM-8-256`) support:** Stopped blanket-blocking all Imagination vendor IDs before benchmarking. **Legacy PowerVR Rogue GPUs** (`GE83xx`, `GM9xxx`, etc.) remain strictly rejected, while modern **B-Series (`BXM-8-256` on Dimensity 7020 / 7025)** now runs the real Vulkan compute benchmark and unlocks **`Supported · 2× Balanced`** only when verified.
+- **Persistent follow-verification across OS background kills:** Synchronously commits pending verification timestamps to disk when opening YouTube, Instagram, or TikTok and reconciles them on launch and resume (with reboot clock-reset safety) so verification never resets to `0/3` on devices that close background apps aggressively.
+- **Samsung Galaxy A55 (`Exynos 1480` / `Xclipse 530`) mode-switch distortion & duplicate-filter fix:**
+  - Automatically clears stale Vulkan 1.1 temporal flow history and enforces a full 2-frame warmup on Frame-Gen multiplier changes and scene cuts.
+  - Re-reads live config after the duplicate pre-filter fence wait so mid-frame multiplier changes never feed stale settings.
+  - Tightened `CaptureDupFilter` (`55 ms` max heartbeat, `3` interleaved fast-cadence frames, arrival-interval check) so normal `30 FPS` frames on `120 Hz` displays are never dropped.
+
+### Release File
+- `GameZ-v1.0.1.apk` (`8,094,486` bytes, universal `arm64-v8a` + `armeabi-v7a`)
+- SHA-256: `8fd2ce4a324ac5f8e75926deb1e54d11889d1db94481229f06949696a8662f2e`
+- Signing Cert SHA-256: `5b1b33741cf3338ed8687f59b61a915624ae9a196ec50b5f9477ebfed2c6e1b3`
+
+---
+
 ## v1.0.0 (Official Release) — 2026-12-29
 
 Official global release of **GameZ v1.0.0** — native Rust + Vulkan Frame Generation, 7 upgraded live visual filters, ultra-light zero-copy screen recorder, smart background auto-updater, Fair-Play Mode, and complete gaming performance suite for Android (Zero Root).

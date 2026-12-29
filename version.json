@@ -1,20 +1,18 @@
 {
-  "versionName": "1.0.0",
-  "versionCode": 59,
-  "tag": "v1.0.0",
-  "releaseUrl": "https://github.com/HM-dev3/GameZ/releases/tag/v1.0.0",
-  "apkUrl": "https://github.com/HM-dev3/GameZ/releases/download/v1.0.0/GameZ-v1.0.0.apk",
-  "apkSha256": "a83c11e15df2b3bad54858f7937954c5c82f1cf5a291269473286d02630b0b0b",
-  "sha256SumsUrl": "https://github.com/HM-dev3/GameZ/releases/download/v1.0.0/SHA256SUMS.txt",
+  "versionName": "1.0.1",
+  "versionCode": 60,
+  "tag": "v1.0.1",
+  "releaseUrl": "https://github.com/HM-dev3/GameZ/releases/tag/v1.0.1",
+  "apkUrl": "https://github.com/HM-dev3/GameZ/releases/download/v1.0.1/GameZ-v1.0.1.apk",
+  "apkSha256": "8fd2ce4a324ac5f8e75926deb1e54d11889d1db94481229f06949696a8662f2e",
+  "sha256SumsUrl": "https://github.com/HM-dev3/GameZ/releases/download/v1.0.1/SHA256SUMS.txt",
   "changelog": [
-    "Official GameZ v1.0.0 release — removes all beta labels and graduates the full native Rust + Vulkan gaming suite.",
-    "7 upgraded live Vulkan visual filters: Shadow / Night-Vision, Tactical Edge, True OLED Black, Anime / Cel-Shaded, Cyberpunk, Thermal Scope, and Eye-Care Warm — sharper, stronger, and NaN-safe.",
-    "Ultra-light zero-copy Vulkan screen recorder: hardware H.265 default, 192 kbps audio, and live HUD, Crosshair, and Command Dock overlay compositing with zero frame-gen interference.",
-    "Smart background auto-updater with SHA-256 verification, 3-tier install engine, reopen-to-install, and post-update What's New summary.",
-    "Strict hardware verification with sealed low-end 2x cap, Exynos 1580 / Xclipse 540 tuning, Android 10–17 overlay exclusion fix, duplicate-frame pre-filter, and Low Latency 120 Hz pacing fix.",
-    "Unified Low Latency layout, Fair-Play tactical filter lock indicators, Frame-Gen blocker diagnostics, and synced Boot Splash audio."
+    "Economy 2x VK11 compute budget fix: raises cutoff from 11.5 ms to 15.0 ms for Adreno 610 & Mali-G57 (sealed 2x cap kept) and auto-re-verifies stale v1.0.0 verdicts.",
+    "Benchmark-driven modern Imagination B-Series (BXM-8-256 on Dimensity 7020 / 7025) support — unlocks 2x Balanced Mode when verified, while legacy PowerVR Rogue stays rejected.",
+    "Persistent follow-verification progress saved synchronously across OS background kills (with reboot clock-reset safety).",
+    "Samsung Galaxy A55 (Exynos 1480 / Xclipse 530) mode-switch distortion fix: clears stale VK11 flow history, enforces 2-frame warmup, and tightens duplicate-frame filter for 30 FPS games."
   ],
   "prerelease": false,
-  "policy": "v1|seq=32|enabled=1|leaseH=24|minCode=42|latestCode=59|deadline=1798625381|issued=1798538983|msg=GameZ v1.0.0 Official Release is live! Update now to continue.",
-  "policySig": "b4f8a7b61bb28dd4ce43d16189e924c5a8e2f440871efc96d5cfedbd2eae3e8ca5a65ce2b9399412d14f4407303a6ea1fac5fcfa22f86cf299de7656b9eb5000"
+  "policy": "v1|seq=33|enabled=1|leaseH=24|minCode=42|latestCode=60|deadline=1798630485|issued=1798544087|msg=GameZ v1.0.1 is live with major compatibility, verification, and Xclipse stability fixes! Update now.",
+  "policySig": "7de48bd526dd20476157dbe15e51906c412cbed1d319c79ffb53a935516e68f79550077f5d6461da2158edc842a2f1098e9735b9b4c01553f4a14bd20d2ba800"
 }
