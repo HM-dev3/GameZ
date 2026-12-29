@@ -4,7 +4,7 @@
   "tag": "v1.0.0",
   "releaseUrl": "https://github.com/HM-dev3/GameZ/releases/tag/v1.0.0",
   "apkUrl": "https://github.com/HM-dev3/GameZ/releases/download/v1.0.0/GameZ-v1.0.0.apk",
-  "apkSha256": "eca6d978a9e38a711252cbbafe16dfc44f8b62be4d51a35b62480e542a937bd6",
+  "apkSha256": "a83c11e15df2b3bad54858f7937954c5c82f1cf5a291269473286d02630b0b0b",
   "sha256SumsUrl": "https://github.com/HM-dev3/GameZ/releases/download/v1.0.0/SHA256SUMS.txt",
   "changelog": [
     "Official GameZ v1.0.0 release — removes all beta labels and graduates the full native Rust + Vulkan gaming suite.",
@@ -15,6 +15,6 @@
     "Unified Low Latency layout, Fair-Play tactical filter lock indicators, Frame-Gen blocker diagnostics, and synced Boot Splash audio."
   ],
   "prerelease": false,
-  "policy": "v1|seq=31|enabled=1|leaseH=24|minCode=42|latestCode=59|deadline=1798624866|issued=1798538469|msg=GameZ v1.0.0 Official Release is live! Update now to continue.",
-  "policySig": "3caafcfac24089411d8589918296f0a0c400da0709852adf2779c1e1c7e8c5afcd560a001e069715cf96e41c415f3871df3b0b84bf6bf2c4318ef6df6de93708"
+  "policy": "v1|seq=32|enabled=1|leaseH=24|minCode=42|latestCode=59|deadline=1798625381|issued=1798538983|msg=GameZ v1.0.0 Official Release is live! Update now to continue.",
+  "policySig": "b4f8a7b61bb28dd4ce43d16189e924c5a8e2f440871efc96d5cfedbd2eae3e8ca5a65ce2b9399412d14f4407303a6ea1fac5fcfa22f86cf299de7656b9eb5000"
 }
