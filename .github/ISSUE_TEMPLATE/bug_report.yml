@@ -1,12 +1,12 @@
 name: Bug Report
-description: Report a crash, glitch, or incorrect behavior in GameZ Beta.
+description: Report a crash, glitch, or incorrect behavior in GameZ.
 title: "[Bug]: "
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thanks for testing GameZ Beta. Please fill every field so the issue can be reproduced quickly.
+        Thanks for using GameZ. Please fill every field so the issue can be reproduced quickly.
   - type: input
     id: phone
     attributes:
@@ -52,7 +52,7 @@ body:
     attributes:
       label: Steps to Reproduce
       placeholder: |
-        1. Open GameZ Beta and activate the engine
+        1. Open GameZ and activate the engine
         2. Launch the game and arm the engine
         3. ...
     validations:
@@ -61,7 +61,7 @@ body:
     id: device_report
     attributes:
       label: GameZ Device Report
-      description: Open Settings inside GameZ Beta, tap "Copy Device Report", and paste the full text here.
+      description: Open Settings inside GameZ, tap "Copy Device Report", and paste the full text here.
       render: text
     validations:
       required: true

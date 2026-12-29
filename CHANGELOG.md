@@ -2,6 +2,31 @@
 
 All notable changes to GameZ are documented in this file.
 
+## v1.0.0 (Official Release) — 2026-12-29
+
+Official global release of **GameZ v1.0.0** — native Rust + Vulkan Frame Generation, 7 upgraded live visual filters, ultra-light zero-copy screen recorder, smart background auto-updater, Fair-Play Mode, and complete gaming performance suite for Android (Zero Root).
+
+> **Important Update Notice:** Earlier beta builds will prompt you to update to **GameZ v1.0.0**. **`v1.0.0-beta.41` has 24 hours** to update before locking until updated; **`v1.0.0-beta.40` and earlier** require an immediate update to continue.
+
+- **Official release polish:** Removes all beta labels across the app and graduates the pure monochrome Obsidian Black & Pearl White Liquid Glass interface, synced Boot Splash audio, refreshed chrome Z logo, and unified Low Latency toggle layout.
+- **7 upgraded live Vulkan visual filters:** Stronger, sharper, single-blend, NaN-safe rendering across **Shadow / Night-Vision**, **Tactical Edge**, **True OLED Black**, **Anime / Cel-Shaded**, **Cyberpunk**, **Thermal Scope**, and **Eye-Care Warm** — with explicit Fair-Play lock indicators on tactical filters.
+- **Ultra-light zero-copy Vulkan screen recorder:** Hardware **H.265** default with sublinear auto-bitrate, **192 kbps** AAC audio (simplified clean UI with no bitrate clutter), and live premultiplied **HUD / Crosshair / Command Dock** overlay compositing with zero frame-generation interference, plus a **Clean gameplay** toggle and **1-tap Clean Screenshot**.
+- **Smart background auto-updater:** Silent background download with **SHA-256 verification**, 3-tier install engine, reopen-to-install safety, anti-boot-loop protection, and a post-update **What's New** dialog.
+- **Cross-device stability & hardware protection:**
+  - Android 10–17 overlay exclusion and trusted-opacity fix so HUD and Command Dock stay crisp and never double inside optical flow.
+  - Adaptive zero-copy duplicate-frame pre-filter for clean cadence and optical flow on 120 Hz VirtualDisplay capture.
+  - Preserves hardware-calibrated `sfLead = 3` and 2 in-flight generated frames with **Low Latency ON** on high-refresh Android 17 devices.
+  - Dedicated **Samsung Galaxy A56 (`Exynos 1580` / `Xclipse 540`)** tuning alongside broader Adreno, Mali, Immortalis, and Xclipse compatibility.
+  - Strict incompatible-chip rejection (32-bit, PowerVR, software Vulkan, `< Vulkan 1.1`) and sealed **2× low-end cap** with clear Frame-Gen blocker notices.
+- **Fair-Play Mode & Anti-Cheat Footprint Audit:** Optional competitive Fair-Play mode locking Crosshair, Tactical Filters, Mistouch Guard, Hyper Lock, Auto-Boost, and Vault Hide off, paired with a transparent environment audit in Settings.
+
+### Release File
+- `GameZ-v1.0.0.apk` (`8,090,902` bytes, universal `arm64-v8a` + `armeabi-v7a`)
+- SHA-256: `a83c11e15df2b3bad54858f7937954c5c82f1cf5a291269473286d02630b0b0b`
+- Signing Cert SHA-256: `5b1b33741cf3338ed8687f59b61a915624ae9a196ec50b5f9477ebfed2c6e1b3`
+
+---
+
 ## v1.0.0-beta.41 (Open Beta) — 2026-12-23
 
 **One-time support gate.** After installing this update, GameZ asks you once to follow GameZ on YouTube, Instagram, and TikTok — the only support we ask for — and unlocks once all three are opened. The gate is shown only once and never again; everything else is unchanged from v1.0.0-beta.40.
