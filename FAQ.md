@@ -1,6 +1,6 @@
 # GameZ — Official Community Q&A
 
-Real questions from the GameZ community — answered for **v1.0.0**.
+Real questions from the GameZ community — answered for **v1.0.4**.
 
 ---
 
@@ -12,11 +12,11 @@ GameZ is powered by **Z Frame Generator**, a lightweight native engine running d
 
 ### 2. Is GameZ completely free, or do we have to pay?
 
-It is **100% free for everyone**. Download the official signed `v1.0.0` APK right now on [GitHub Releases](https://github.com/HM-dev3/GameZ/releases/latest) — no accounts, no activation keys, and no subscriptions.
+It is **100% free for everyone**. Download the official signed `v1.0.4` APK right now on [GitHub Releases](https://github.com/HM-dev3/GameZ/releases/latest) — no accounts, no activation keys, and no subscriptions.
 
 ### 3. What are the device requirements — does it work on any phone?
 
-GameZ requires **Android 10+ (64-bit `arm64-v8a`)** with a **hardware Vulkan 1.1+ GPU** and **zero root**. Mid-range and budget devices automatically use **Economy Mode** (strictly capped at `2×`), while incompatible chips (32-bit, PowerVR, software Vulkan, `< Vulkan 1.1`) are honestly blocked from Frame Generation and unlocked into **Lightweight Performance Mode** so you still get Deep Booster, Sharpness + HDR Vibrance, Refresh-Rate Lock, Crosshair, and Metrics HUD without extra lag. See [COMPATIBILITY.md](COMPATIBILITY.md) for the full list.
+Frame Generation requires **Android 10+ (64-bit `arm64-v8a`)** with a **hardware Vulkan 1.1+ GPU** and **zero root**. Mid-range and budget devices automatically use **Economy Mode** (strictly capped at `2×`), while incompatible chips (32-bit, PowerVR, software Vulkan, `< Vulkan 1.1`, or Android 9) are honestly blocked from Frame Generation and unlocked into **Tools Suite Mode** so you still get Deep Booster, Metrics HUD & Ping, Crosshair, Refresh-Rate Lock, Focus Shield, Footstep EQ, Clean Screenshot, Standard Screen Recorder, and Private Game Vault without extra lag. See [COMPATIBILITY.md](COMPATIBILITY.md) for the full list.
 
 ### 4. I have a Snapdragon phone with a 120Hz display — can I get at least 90 FPS on games locked at 60?
 
@@ -68,11 +68,11 @@ Even top flagships get held back by game-side 60 FPS locks on 120Hz / 144Hz / 16
 
 ### 15. Where is the download link?
 
-Download the official signed `v1.0.0` APK directly from [GitHub Releases](https://github.com/HM-dev3/GameZ/releases/latest). Install it, finish the in-app setup wizard, and you're ready to play.
+Download the official signed `v1.0.4` APK directly from [GitHub Releases](https://github.com/HM-dev3/GameZ/releases/latest). Install it, finish the in-app setup wizard, and you're ready to play.
 
 ---
 
-## Part 2: New in v1.0.0 & Everyday Usage
+## Part 2: Everyday Usage
 
 ### 16. How do the 7 live Vulkan Visual Filters work?
 
@@ -88,7 +88,7 @@ GameZ checks `version.json` on GitHub and downloads verified updates silently in
 
 ### 19. Why are low-end devices capped at `2×` and incompatible chips blocked?
 
-Frame generation has real GPU compute budgets per frame. On low-end chips, pushing past `2×` causes dropped frames, stutter, and severe heat — so GameZ enforces a **sealed `2×` cap** (which cannot be bypassed or spoofed). Similarly, chips that physically cannot run real-time Vulkan 1.1+ compute (32-bit-only, PowerVR, software Vulkan) are honestly marked **Not Supported** for Frame Generation while keeping **Lightweight Performance Mode** utilities available.
+Frame generation has real GPU compute budgets per frame. On low-end chips, pushing past `2×` causes dropped frames, stutter, and severe heat — so GameZ enforces a **sealed `2×` cap** (which cannot be bypassed or spoofed). Similarly, chips that physically cannot run real-time Vulkan 1.1+ compute (32-bit-only, PowerVR, software Vulkan) are honestly marked **Not Supported** for Frame Generation while keeping **Tools Suite Mode** utilities available.
 
 ### 20. Do I need Root or a PC to use GameZ?
 

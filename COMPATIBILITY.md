@@ -2,7 +2,7 @@
 
 ## Minimum Requirements
 
-- **Android 10 or higher (64-bit `arm64-v8a`)** · **Hardware Vulkan 1.1+ GPU** · **Zero Root needed**
+- **Android 9 or higher** for Tools Suite Mode; **Android 10 or higher (64-bit `arm64-v8a`)** with a **Hardware Vulkan 1.1+ GPU** for Frame Generation · **Zero Root needed**
 - **Android 11–17 activation:** Built-in Wireless Debugging, Shizuku, or PC ADB.
 - **Android 10 activation:** One-tap Shizuku detection, copyable 1-line PC USB ADB command, or optional Root if present.
 - **APK packaging:** Universal release APK (`arm64-v8a` + `armeabi-v7a`). Frame Generation requires 64-bit hardware with Vulkan 1.1+ compute support.
@@ -52,7 +52,7 @@ Behind the scenes, GameZ automatically selects the fastest safe engine tier:
 - Legacy PowerVR Rogue GPUs (e.g., PowerVR Rogue GE8320, GE8322, GM9446)
 - Software / CPU Vulkan renderers
 - Devices lacking **Vulkan 1.1+** hardware graphics drivers
-- Android 9 (API 28) or older
+- Android 9 (API 28) runs in **Tools Suite Mode** only; Android 8.1 or older (API < 28) is not supported
 
 ---
 
