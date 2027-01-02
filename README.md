@@ -163,7 +163,7 @@ Captured live over PUBG MOBILE on a POCO F5 (Snapdragon 7+ Gen 2 / Adreno 725, 2
 - **2×, 3×, and Custom (1.0×–3.0×) multipliers** supporting high-refresh displays up to **120 / 144 / 165 / 240 Hz** (panel-dependent).
 - **Strict hardware verification & sealed low-end `2×` cap** — incompatible chips (32-bit-only, PowerVR, software Vulkan, `< Vulkan 1.1`) are honestly blocked from frame generation, low-end hardware stays capped at `2×` for stability, and clear in-app blocker diagnostics explain when an OEM overlay or capture state prevents frame generation.
 - **Cross-vendor tuning** — includes dedicated **Samsung Galaxy A56 (`Exynos 1580` / `Xclipse 540`)** tuning, adaptive duplicate-frame pre-filtering for 120 Hz capture, Android 10–17 overlay exclusion, and hardware-calibrated `sfLead = 3` preservation with **Competitive Low Latency ON**.
-- **Adjustable 20%–100% + AUTO Flow Scale** with **Economy Mode (20%–35%)** for mid/budget GPUs and **Lightweight Performance Mode** for unsupported devices.
+- **Adjustable 20%–100% + AUTO Flow Scale** with **Economy Mode (20%–35%)** for mid/budget GPUs and **Tools Suite Mode** for unsupported devices.
 - **Automatic zero-window pause / resume** — 0% GPU on Home, Recents, or the Notification Shade, with instant resume on return to the game.
 
 ### 7 Live Vulkan Visual Filters + Sharpness & HDR
@@ -196,15 +196,15 @@ Captured live over PUBG MOBILE on a POCO F5 (Snapdragon 7+ Gen 2 / Adreno 725, 2
 
 ---
 
-## Device & Processor Compatibility (v1.0.0)
+## Device & Processor Compatibility (v1.0.4)
 
-**Minimum Requirements:** Android 10 or higher (64-bit `arm64-v8a`) · Hardware Vulkan 1.1+ GPU · Zero Root needed
+**Minimum Requirements:** Android 9 or higher · Android 10+ with 64-bit `arm64-v8a` and a Hardware Vulkan 1.1+ GPU for Frame Generation · Zero Root needed
 
 | Tier | Verdict | Devices | Notes |
 | :--- | :--- | :--- | :--- |
 | **Fully Supported & Recommended** | `Guaranteed · Verified Working` | **Snapdragon (Adreno 7xx / 8xx):** e.g., 7+ Gen 2 / 7 Gen 3 / 7+ Gen 3, 8 Gen 1 / 2 / 3, 8s Gen 3 / 4, 8 Elite (incl. Adreno 840)<br>**MediaTek Dimensity (8000 & 9000 Series):** Dimensity 8100–9400<br>**Samsung Exynos (Xclipse GPU):** Exynos 1480, **1580 (Galaxy A56 / Xclipse 540)**, 2200, 2400+ | Full performance mode, `2×` / `3×` / Custom multipliers, `50%–100%` Flow Scale headroom |
 | **Economy Mode (Mid & Budget GPUs)** | `Guaranteed` / `Driver Check` | Adreno 710 / 702 / 619 / 610, Mali-G57 / G68 / G77 / G78 / G610 / G615, Snapdragon 4s Gen 2 / 680 / 685 / 695 / 720G / 778G / 865 / 870 / 888, Exynos 1280, Dimensity 700 / 6080 / 6100+ / 6300 / 7050 / 7200 / 7300, Helio G85 / G99 / G99 Ultra / G100 / G200 (incl. Infinix Hot 60 Pro / XOS 15), Google Tensor | Automatic lightweight mode; **low-end devices strictly capped at `2×`** (`30 → 60`) with `AUTO` or `20%–35%` Flow Scale |
-| **Unsupported for Frame Gen** | `Not Working · Unsupported` | 32-bit-only (`armeabi-v7a`), PowerVR, software / CPU Vulkan, `< Vulkan 1.1`, Android 9- | Frame Gen strictly blocked (honest notice); unlocks Deep Booster, Sharpness + HDR Vibrance, Refresh Lock, Metrics HUD, Crosshair, Focus Shield &amp; Vault |
+| **Tools Suite Mode (Not Supported for Frame Gen)** | `Not Working · Unsupported` | 32-bit-only (`armeabi-v7a`), PowerVR, software / CPU Vulkan, `< Vulkan 1.1`, Android 9 | Frame Gen strictly blocked (honest notice); unlocks Deep Booster, Metrics HUD &amp; Ping, Crosshair, Refresh Lock, Focus Shield, Footstep EQ, Clean Screenshot, Standard Screen Recorder &amp; Private Game Vault |
 
 See [COMPATIBILITY.md](COMPATIBILITY.md) for the full compatibility sheet.
 
@@ -212,7 +212,7 @@ See [COMPATIBILITY.md](COMPATIBILITY.md) for the full compatibility sheet.
 
 ## Zero-Root Setup & Permissions
 
-1. **Install** the official `v1.0.0` APK from [GitHub Releases](https://github.com/HM-dev3/GameZ/releases/latest).
+1. **Install** the official `v1.0.4` APK from [GitHub Releases](https://github.com/HM-dev3/GameZ/releases/latest).
    - **Google Play Protect prompt?** Because GameZ is distributed directly outside the Play Store, Play Protect may show a first-time scan dialog — tap **More details → Install anyway**.
 2. **Activate the engine:**
    - **Android 11–17:** Enable *Wireless debugging* (`Settings → Developer options → Wireless debugging`). Use the built-in **Start Pairing Notification** flow with the 6-digit code from *Pair device with pairing code* (or Shizuku / PC ADB / optional Root).
@@ -247,7 +247,7 @@ You can also start from [GitHub Issues](https://github.com/HM-dev3/GameZ/issues/
 
 ## Community Q&A
 
-Real questions from the GameZ community — answered for **v1.0.0**. Prefer a single page? Open [FAQ.md](FAQ.md).
+Real questions from the GameZ community — answered for **v1.0.4**. Prefer a single page? Open [FAQ.md](FAQ.md).
 
 <details>
 <summary><b>1. How does GameZ increase FPS — does it force the phone to use more power?</b></summary>
@@ -259,7 +259,7 @@ GameZ is powered by **Z Frame Generator**, a lightweight native engine running d
 <details>
 <summary><b>2. Is GameZ completely free?</b></summary>
 
-Yes — **100% free for everyone**. Download the official signed `v1.0.0` APK from [GitHub Releases](https://github.com/HM-dev3/GameZ/releases/latest) with no accounts, no activation keys, and no subscriptions.
+Yes — **100% free for everyone**. Download the official signed `v1.0.4` APK from [GitHub Releases](https://github.com/HM-dev3/GameZ/releases/latest) with no accounts, no activation keys, and no subscriptions.
 
 </details>
 
@@ -287,7 +287,7 @@ GameZ checks GitHub for updates and downloads verified APKs silently in the back
 <details>
 <summary><b>6. Why are low-end devices capped at 2× and incompatible chips blocked?</b></summary>
 
-On low-end GPUs, forcing past `2×` causes severe drops and heat — so GameZ seals a hardware-enforced **`2×` cap**. Chips unable to run real-time Vulkan 1.1+ compute (32-bit, PowerVR, software Vulkan) are honestly marked **Not Working · Unsupported** for Frame Generation while keeping **Lightweight Performance Mode** utilities available.
+On low-end GPUs, forcing past `2×` causes severe drops and heat — so GameZ seals a hardware-enforced **`2×` cap**. Chips unable to run real-time Vulkan 1.1+ compute (32-bit, PowerVR, software Vulkan) are honestly marked **Not Working · Unsupported** for Frame Generation while keeping **Tools Suite Mode** utilities available.
 
 </details>
 
