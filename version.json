@@ -1,18 +1,18 @@
 {
-  "versionName": "1.0.4",
-  "versionCode": 63,
-  "tag": "v1.0.4",
-  "releaseUrl": "https://github.com/HM-dev3/GameZ/releases/tag/v1.0.4",
-  "apkUrl": "https://github.com/HM-dev3/GameZ/releases/download/v1.0.4/GameZ-v1.0.4.apk",
-  "apkSha256": "7c064a93d98ccab4979735130c4bb342208b2501f8c6c75436e9551ec12a9056",
-  "sha256SumsUrl": "https://github.com/HM-dev3/GameZ/releases/download/v1.0.4/SHA256SUMS.txt",
+  "versionName": "1.1.0",
+  "versionCode": 65,
+  "tag": "v1.1.0",
+  "releaseUrl": "https://github.com/HM-dev3/GameZ/releases/tag/v1.1.0",
+  "apkUrl": "https://github.com/HM-dev3/GameZ/releases/download/v1.1.0/GameZ-v1.1.0.apk",
+  "apkSha256": "a7848aa68edbc03410135d577eab946d1fb3bb296d5c7f5bc9f1d9976f99c96a",
+  "sha256SumsUrl": "https://github.com/HM-dev3/GameZ/releases/download/v1.1.0/SHA256SUMS.txt",
   "changelog": [
-    "Instant first-launch Frame Generation: fixes orientation/capture startup races, dark-splash guard latches, and HyperOS 3/4 overlay opacity false blocks so Frame Gen activates immediately without leaving and returning.",
-    "Unstoppable Frame Generation under heat & heavy load: removes 60 Hz, thermal, and overload detaches and permanent black-screen lockouts across all supported chips and Android ROMs.",
-    "Faster mid-range & 2K synthesis + dedicated HDR fast path: eliminates upscaled fragment-warp overhead on Adreno 619 / 610 / 640 and Mali-G57, adds a 1-tap HDR shader path, and fixes HiOS 16 refresh lock & Shizuku capability reporting.",
-    "Professional Tools Suite Mode: devices whose hardware cannot run Frame Generation now unlock Deep Booster, Metrics HUD, Crosshair, Refresh Lock, Focus Shield, Footstep EQ, Clean Screenshot, Standard Screen Recorder, and Private Game Vault with clear per-device explanations."
+    "Unified 3-Tier iPad View (WIDE / BALANCED / ULTRA) & Zero Black-Screen Engine: live mid-match aspect expansion across Vulkan 1.1+ devices with full POCO F7 (Adreno 825 / HyperOS), OnePlus 15 (Adreno 840 / ColorOS 17 / Android 17), Mali, Tensor, Exynos & PowerVR fixes, seamless daemon auto-handoff, and clean native recovery.",
+    "Gaming-Tier Touch Macros (Rapid Tap, Multi Combo, Recorded) with S/M/L/XL Triggers: 1-100 taps/s rapid fire, 2-8 pin combos, live gesture recording, dynamic 0..9 UE4/Unity multi-touch merging, extra-large XL (116 dp) trigger pins, and automatic Fair-Play Mode lockout.",
+    "Frameless Obsidian Singularity Deep Booster & Upgraded 5-Tab Liquid Glass Command Dock: continuous zero-pop singularity boost animation in app and overlay, sleek twin tapered hairline orbiting glow, compact controls, ambient dock snow, and circle-free angular Tactical Crosshairs.",
+    "Deep Cross-Vendor Vulkan, Recorder & Onboarding Upgrade: 551-issue forensic hardening (zero AImageReader teardown deadlock, audio-preserving recorder pause/resume, volume-key non-pause, 7/7 Live Self-Test), plus the optional pre-launch Quick Tutorial video card and Discord Community support."
   ],
   "prerelease": false,
-  "policy": "v1|seq=36|enabled=1|leaseH=24|minCode=42|latestCode=63|deadline=1798664043|issued=1798577646|msg=GameZ v1.0.4 is live - instant first-launch Frame Gen, unstoppable gameplay under heat/load, faster mid-range synthesis & HDR, and Tools Suite Mode! Update now.",
-  "policySig": "356404c07121281d1808ede49165560de726ce2a5e193fb8dbcaac8ebdd523ba860f8b15e9743c8ca4152e32f14935d7cbbdf176258fc940c02360a6572b680b"
+  "policy": "v1|seq=37|enabled=1|leaseH=24|minCode=42|latestCode=65|deadline=1799505318|issued=1798900518|msg=GameZ v1.1.0 major update is live - 3-tier iPad View (WIDE/BALANCED/ULTRA), Touch Macros with XL triggers, Obsidian Singularity Boost, Quick Tutorial & cross-vendor stability fixes! Update within 7 days.",
+  "policySig": "684b50e135da8a9f4bc6b5ea1a55c4eb647bdf93aa9e83f855002c54b24f67c577d1d08e3a5ad94a56286adcb04244dc351ba4f8545ac2b87c3e1524ecd85e05"
 }

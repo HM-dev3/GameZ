@@ -2,6 +2,42 @@
 
 All notable changes to GameZ are documented in this file.
 
+## v1.1.0 — 2027-01-02
+
+Major feature, UI, cross-vendor Vulkan, iPad View, and Touch Macro release — completing a full forensic audit across all 551 historical issues and live multi-device validation across Android 10–17.
+
+> **7-Day Update Notice:** All previous builds (`v1.0.4`, `v1.0.3`, `v1.0.2`, `v1.0.1`, `v1.0.0`, and `v1.0.0-beta.41`) are automatically notified and have a **7-day (1-week)** update window to upgrade to **v1.1.0** before locking until updated. `v1.0.0-beta.40` and earlier require an immediate update.
+
+- **Unified 3-Tier iPad View (`WIDE` / `BALANCED` / `ULTRA` + `OFF`) & Zero Black-Screen Engine:**
+  - Replaced legacy manual/experimental iPad sizing with three hardware-calibrated, Vulkan `16 px`-aligned presets (`WIDE`, `BALANCED` `4:3`, `ULTRA`) switchable live mid-match from the floating Command Dock with clean native resolution/density restoration on exit or Home.
+  - Fixed POCO F7 (`Adreno 825` / HyperOS 2–3) complete black screen on iPad Mode activation and eliminated OnePlus 15 (`Adreno 840` / ColorOS 17 / Android 17) mid-match overlay disappearance when customizing iPad View or upgrading over a live background daemon.
+  - Added automatic stale-daemon detection & seamless self-handoff across `versionCode`, protocol version, and APK path changes, paired with backward-compatible VirtualDisplay fallback (`PrivilegedVirtualDisplayCompat`) so users updating from `v1.0.4` never lose overlays or resize support.
+  - Fixed multi-task game liveness detection so in-game sign-in or billing dialogs never falsely trigger iPad auto-exit, debounced transient OEM focus blips so open Command Docks stay pinned, and raised heavy UE4/Unity swapchain resize timeouts.
+- **Gaming-Tier Touch Macros (`RAPID TAP`, `MULTI COMBO`, `RECORDED`) + `XL` Triggers:**
+  - Added full external Touch Macro engine supporting `1–100 taps/s` Rapid Tap (`HOLD` / `TOGGLE` / `BURST`), `2–8` pin Multi Combo (sequential or synchronized `SYNC`), and live gesture recording (`0.25×–4.0×` playback) with optional timing/position variance.
+  - Built a dynamic `0..9` Unified Multi-Touch Pointer Merger engineered for Unreal Engine 4/5 (`PUBG MOBILE`) and Unity so simultaneous human fingers and macro pins never drop inputs or trigger `ACTION_CANCEL`.
+  - Added **`XL` (`116 dp`, `2×` Large)** macro trigger button size (`S | M | L | XL`), automatic Fair-Play Mode lockout, and transparent PvP disclosure in the Anti-Cheat Safety Audit.
+- **Frameless Continuous Obsidian Singularity Deep Booster:**
+  - Replaced static boost progress bars with a continuous `dt`-integrated monochrome Obsidian Singularity animation (`IDLE → LOCKING → IMPLODING → SUPERNOVA → SETTLED`) rendering completely frameless over GameZ's native obsidian and Liquid Glass surfaces in both the app and the in-game Command Dock `TOOLS` tab — zero restart pop on tap and smooth non-clipping progress text.
+  - Protected Shizuku and root managers from accidental background force-stop during Deep Boost.
+- **Upgraded 5-Tab Liquid Glass Command Dock & Visual Polish:**
+  - Reorganized the floating Command Dock into five clean tabs (`Z-FG · TOOLS · MACRO · HUD · AIM`), upgraded expandable sections (`VISUALS`, `REC SETTINGS`, macro cards) with twin tapered hairline orbiting specular light and compact uniform segmented controls, restored ambient Seasonal Snow inside the live dock, removed duplicate quick actions from `Z-FG`, and replaced circular crosshair frames with angular tactical **`BRACKET`** styling.
+  - Fixed `Settings` status-bar clearance on tall camera-island displays, eliminated spurious `"Usage Access missing"` self-test warnings when the privileged engine is active (`7 passed · 0 warnings · 0 failed`), and fixed `CENTER DOT` dock toggling.
+- **Pre-Launch Quick Tutorial & Optional Community Discord:**
+  - Added an optional, skippable **Quick Tutorial** screen (`https://youtube.com/shorts/z59t1zYZw_Y`) right before entering the dashboard (also replayable anytime from Settings).
+  - Added an optional **Discord Community** card (`https://discord.gg/mwfHqfJZp`) directly beneath the one-time YouTube / Instagram / TikTok verification gate (while keeping Discord strictly optional).
+- **Deep Cross-Vendor Vulkan, Recorder & Stability Hardening (551-Issue Forensic Audit):**
+  - Eliminated a 4-thread `AImageReader` teardown deadlock & use-after-free during rapid back-to-back iPad preset switches (`21/21` consecutive dock switches verified with `0` CloseGuard/ANR issues).
+  - Fixed `VK_QUEUE_FAMILY_EXTERNAL` fallback, `vkGetAndroidHardwareBufferPropertiesANDROID` pre-bind memory requirements, non-`DEVICE_LOCAL` AHB heap support, `AHardwareBuffer` double-release, retired swapchain teardown order, `rcas_present.frag` uniform control flow, and FP32 probe fallback across Adreno 8xx UBWC, Mali AFBC, Exynos Xclipse, Tensor, and PowerVR Android 9–17 devices.
+  - Fixed Screen Recorder pause killing audio threads (audio now stays synchronized across Pause & Resume), VirtualDisplay resume `CLOCK_BOOTTIME` freeze, portrait alignment/cap swapping, 450 ms screenshot timeout deadlock, hardware Volume-key non-pause, Footstep EQ transient latch, direct game-to-game Fair-Play profile switching, buffered self-update writes, and Wireless ADB IPv6/ephemeral SPKI trust recovery.
+
+### Release File
+- `GameZ-v1.1.0.apk` (`8,058,249` bytes, universal `arm64-v8a` + `armeabi-v7a`)
+- SHA-256: `a7848aa68edbc03410135d577eab946d1fb3bb296d5c7f5bc9f1d9976f99c96a`
+- Signing Cert SHA-256: `5b1b33741cf3338ed8687f59b61a915624ae9a196ec50b5f9477ebfed2c6e1b3`
+
+---
+
 ## v1.0.4 — 2026-12-30
 
 Major first-launch reliability, unstoppable Frame Generation, mid-range performance, and professional Tools Suite Mode release across Android 9+ devices.
