@@ -237,6 +237,8 @@ See [COMPATIBILITY.md](COMPATIBILITY.md) for the full compatibility sheet.
 
 ## How to Report Issues
 
+Before opening an issue, check the **Troubleshooting** section in [FAQ.md](FAQ.md#part-3-troubleshooting) — it covers locked features, "Capture blocked", the engine not arming, and install problems.
+
 1. Open **GameZ → Settings** and tap **Copy Device Report**.
 2. Tap **Report Issue** to open the GitHub bug form.
 3. Paste the device report into the **GameZ Device Report** field, describe the game and steps, and submit.

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: GameZ FAQ & Troubleshooting
+    url: https://github.com/HM-dev3/GameZ/blob/main/FAQ.md
+    about: Answers to common questions — locked features, "Capture blocked", engine not arming, install problems and more.
+  - name: Device & Processor Compatibility
+    url: https://github.com/HM-dev3/GameZ/blob/main/COMPATIBILITY.md
+    about: Check if your phone supports Frame Generation or Tools Suite Mode before opening an issue.
