@@ -113,3 +113,39 @@ Flow Scale controls motion-tracking detail: **20%–35% Economy Mode** targets s
 ### 25. If I hide a game in the Private GameZ Vault, will I lose my game data or login?
 
 Not at all! Hiding a game only removes its icon from your home screen and app drawer — all your data, updates, and logins stay 100% untouched. It launches directly from GameZ and includes a one-tap **Restore All** button anytime.
+
+---
+
+## Part 3: Troubleshooting
+
+### 26. The APK download or the in-app update fails. What should I do?
+
+First check that your phone has enough free storage and a stable internet connection. If the in-app update still fails, download the `v1.0.4` APK directly from [GitHub Releases](https://github.com/HM-dev3/GameZ/releases/latest) and install it over your current version. If the problem continues, report it with a **GameZ Device Report** so the updater logs can be checked.
+
+### 27. The app shows "Wireless Bridge offline" or the engine does not arm. What should I do?
+
+GameZ needs **Wireless Debugging** to stay ON while you play. After a reboot, or when Android turns Wireless Debugging off, reconnect inside GameZ. Also allow GameZ to run in the background: set battery to *Unrestricted* and allow autostart. On Infinix / Tecno, keep *USB Debugging* ON next to *Wireless Debugging*. See the OEM Tips in [README.md](README.md#oem-tips).
+
+### 28. The overlay says "Capture blocked · Frame Gen inactive" in every game. What does it mean?
+
+This message means the engine is active, but something that overlaps or blocks the screen is stopping frame generation. Turn OFF your phone's built-in gaming overlay (**Game Turbo**, **Game Booster**, **Games Toolkit**, **Ultra Game Mode**, **Moto Gametime**, **Game Genie**, **XArena / Game Mode**, and similar), close other screen recorders or mirroring apps, and open the game again. If it still fails, copy a **GameZ Device Report** and attach it to a new issue — the report shows the exact blocker.
+
+### 29. The app says my device is incompatible or the features are locked. Why?
+
+If your hardware cannot run Frame Generation (32-bit only, legacy PowerVR Rogue, software Vulkan, `< Vulkan 1.1`, Android 9, or a GPU that fails the real-time benchmark), GameZ switches to **Tools Suite Mode**. Frame Generation and GPU filters stay locked, but Deep Booster, Metrics HUD, Crosshair, Refresh Lock, Focus Shield, Footstep EQ, Clean Screenshot, Standard Screen Recorder, and Private Game Vault stay available. See [COMPATIBILITY.md](COMPATIBILITY.md) for the full list. If you think your chip should be supported, open an issue and paste the full **GameZ Device Report**.
+
+### 30. The Metrics HUD, Crosshair, or Command Dock does not appear. What should I do?
+
+Check that **Display over other apps** is allowed for GameZ. Check that **Fair-Play Mode** is off — it turns Crosshair and tactical filters off for competitive games. Also turn off competing OEM overlays. The HUD, Crosshair, and Command Dock open from the **Edge Beacon** at the screen edge; if the beacon is hidden, bring GameZ to the front and return to the game. If it still fails, attach a **GameZ Device Report** to a new issue.
+
+### 31. Do I need Wi-Fi for Wireless Debugging? I only have mobile data.
+
+Yes. Android's *Wireless Debugging* needs a Wi-Fi connection. A mobile data connection alone is not enough. Use a Wi-Fi network or a hotspot from another phone. On Android 10, GameZ shows a dedicated setup path (Shizuku, one-line PC USB ADB command, or optional Root).
+
+### 32. Can I use an older version of GameZ?
+
+The [Releases](https://github.com/HM-dev3/GameZ/releases) page publishes only the current official version. Older builds are not offered there. If a new version runs slower on your phone than an earlier one, open an issue with a **GameZ Device Report** — that helps the developer find and fix the regression.
+
+### 33. Why does GameZ not work on Android 8 or older?
+
+GameZ needs **Android 9 or higher** (Tools Suite Mode on Android 9). Frame Generation needs **Android 10 or higher** with a 64-bit `arm64-v8a` CPU and a hardware Vulkan 1.1+ GPU. Android 8.1 or older (`API < 28`) is not supported. See [COMPATIBILITY.md](COMPATIBILITY.md).
